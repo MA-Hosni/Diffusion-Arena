@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+websockets
+diffusers
+transformers
+accelerate
+torch
+# better to install torch separately based on your system and CUDA version : pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu128
